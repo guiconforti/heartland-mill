@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Heartland Mill — Certified Organic Flour, Grower-Owned Since 1985 | Marienthal, Kansas</title>
+<meta name="description" content="Heartland Mill is a farmer-owned, certified organic flour mill in Marienthal, Kansas. Hard red winter wheat flours, stone-ground whole wheat, Golden Buffalo, heritage Turkey wheat, rye, spelt, cornmeal and oats — milled for craft bakers since 1985.">
+<link rel="icon" href="https://heartlandmill.com/cdn/shop/files/heartland_logo_700x.png?v=1613747670">
+<link rel="canonical" href="https://heartlandmill.com/">
+<meta property="og:title" content="Heartland Mill — The Farmer's Wheat, The Baker's Flour">
+<meta property="og:description" content="Certified organic flour from a grower-owned mill on the High Plains of western Kansas. Since 1985.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://heartlandmill.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Heartland Mill, Inc.",
+  "description": "Farmer-owned, certified organic flour mill supplying home and professional bakers since 1985.",
+  "url": "https://heartlandmill.com/",
+  "logo": "https://heartlandmill.com/cdn/shop/files/heartland_logo_700x.png?v=1613747670",
+  "telephone": "+1-620-379-4472",
+  "email": "info@heartlandmill.com",
+  "foundingDate": "1985",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "904 Hwy 96",
+    "addressLocality": "Marienthal",
+    "addressRegion": "KS",
+    "postalCode": "67863-6368",
+    "addressCountry": "US"
+  },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+    "opens": "08:30",
+    "closes": "18:00"
+  }]
+}
+</script>
+<style>
+:root{
+  --bran:#221A12;
+  --flour:#FBF8F1;
+  --gold:#FAD018;
+  --gold-deep:#D9A90A;
+  --stamp:#A93B26;
+  --chaff:#6F6553;
+  --line:rgba(34,26,18,.16);
+  --ff-display:'Alfa Slab One', 'Georgia', serif;
+  --ff-body:'Source Serif 4', Georgia, serif;
+  --ff-mono:'IBM Plex Mono', 'Courier New', monospace;
+  --max:1240px;
+  --pad:clamp(20px, 4.5vw, 64px);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+body{
+  font-family:var(--ff-body);
+  font-size:clamp(16px,1.1vw,18px);
+  line-height:1.65;
+  color:var(--bran);
+  background:var(--flour);
+  -webkit-font-smoothing:antialiased;
+  font-variant-numeric: oldstyle-nums;
+}
+::selection{background:var(--gold);color:var(--bran)}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--gold-deep);outline-offset:3px;border-radius:2px}
+
+/* ---------- type utilities ---------- */
+.eyebrow{
+  font-family:var(--ff-mono);
+  font-size:.72rem;
+  font-weight:500;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  color:var(--chaff);
+}
+.lot{
+  display:inline-flex;align-items:center;gap:.55em;
+  font-family:var(--ff-mono);font-size:.7rem;font-weight:600;
+  letter-spacing:.14em;text-transform:uppercase;
+  color:var(--stamp);
+  border:1.5px solid var(--stamp);
+  padding:.4em .85em;
+  border-radius:2px;
+  transform:rotate(-1.2deg);
+  background:rgba(169,59,38,.04);
+}
+.lot::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--stamp);flex:none}
+h2.display{
+  font-family:var(--ff-display);
+  font-weight:400;
+  font-size:clamp(2rem,4.6vw,3.6rem);
+  line-height:1.04;
+  letter-spacing:.005em;
+  text-transform:uppercase;
+  margin:.55em 0 .4em;
+}
+h3.sub{
+  font-family:var(--ff-display);font-weight:400;
+  font-size:clamp(1.15rem,1.9vw,1.5rem);
+  line-height:1.15;letter-spacing:.01em;text-transform:uppercase;
+}
+.lede{font-size:clamp(1.05rem,1.5vw,1.25rem);line-height:1.6;max-width:62ch}
+p+p{margin-top:1em}
+.kicker-rule{width:64px;height:5px;background:var(--gold);margin-top:1.4em}
+
+/* ---------- reveal animation ---------- */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.22,1,.36,1),transform .8s cubic-bezier(.22,1,.36,1)}
+.rv.in{opacity:1;transform:none}
+.rv-stamp{opacity:0;transform:rotate(-7deg) scale(1.25);transition:opacity .45s ease,transform .45s cubic-bezier(.34,1.56,.64,1)}
+.rv-stamp.in{opacity:1;transform:rotate(-1.2deg) scale(1)}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+
+/* ---------- header ---------- */
+.topline{
+  background:var(--bran);color:var(--flour);
+  font-family:var(--ff-mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;
+  display:flex;justify-content:space-between;gap:1rem;
+  padding:.55rem var(--pad);
+}
+.topline a{color:var(--gold);text-decoration:none}
+.topline a:hover{text-decoration:underline}
+.topline .tl-right{display:flex;gap:1.6rem}
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(251,248,241,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  max-width:var(--max);margin:0 auto;
+  display:flex;align-items:center;justify-content:space-between;gap:1.5rem;
+  padding:.7rem var(--pad);
+}
+.brand{display:flex;align-items:center;gap:.85rem;text-decoration:none}
+.brand img{height:52px;width:auto}
+.brand-name{display:flex;flex-direction:column;line-height:1}
+.brand-name b{font-family:var(--ff-display);font-weight:400;font-size:1.18rem;letter-spacing:.02em;text-transform:uppercase}
+.brand-name span{font-family:var(--ff-mono);font-size:.58rem;letter-spacing:.22em;text-transform:uppercase;color:var(--chaff);margin-top:.32em}
+nav.main ul{display:flex;gap:clamp(.9rem,2vw,2rem);list-style:none}
+nav.main a{
+  text-decoration:none;font-family:var(--ff-mono);font-size:.74rem;font-weight:500;
+  letter-spacing:.14em;text-transform:uppercase;
+  padding:.4em 0;position:relative;
+}
+nav.main a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:3px;background:var(--gold);transition:right .25s ease}
+nav.main a:hover::after{right:0}
+.nav-cta{
+  font-family:var(--ff-mono);font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;
+  text-decoration:none;background:var(--bran);color:var(--flour);
+  padding:.8em 1.3em;border-radius:2px;white-space:nowrap;
+  transition:background .2s ease,transform .2s ease;
+}
+.nav-cta:hover{background:var(--stamp);transform:translateY(-1px)}
+.menu-btn{display:none;background:none;border:1.5px solid var(--bran);border-radius:2px;font-family:var(--ff-mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;padding:.6em 1em;cursor:pointer;color:var(--bran)}
+@media (max-width:920px){
+  nav.main{position:fixed;inset:0;top:0;background:var(--flour);display:none;z-index:70;padding:6rem var(--pad)}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:1.6rem}
+  nav.main a{font-size:1.1rem}
+  .menu-btn{display:block;z-index:80;position:relative}
+  .nav-cta{display:none}
+  .topline .tl-right span:first-child{display:none}
+}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;overflow:hidden;background:var(--bran);color:var(--flour)}
+.hero video,.hero .hero-fallback{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.92}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(20,14,8,.82) 0%,rgba(20,14,8,.25) 45%,rgba(20,14,8,.15) 100%)}
+.hero-inner{position:relative;z-index:2;max-width:var(--max);margin:0 auto;width:100%;padding:clamp(4rem,9vh,7rem) var(--pad) clamp(3.2rem,7vh,5.5rem)}
+.hero .eyebrow{color:var(--gold);display:inline-flex;align-items:center;gap:.8em;opacity:0;animation:heroRise 1s .25s cubic-bezier(.22,1,.36,1) forwards}
+.hero .eyebrow::before{content:"";width:34px;height:2px;background:var(--gold)}
+h1{
+  font-family:var(--ff-display);font-weight:400;
+  font-size:clamp(2.5rem,7.2vw,6rem);
+  line-height:.98;letter-spacing:.004em;text-transform:uppercase;
+  max-width:13ch;margin:.32em 0 .35em;
+  text-shadow:0 2px 30px rgba(0,0,0,.35);
+}
+h1 .row{display:block;opacity:0;transform:translateY(.55em);animation:heroRise .9s cubic-bezier(.22,1,.36,1) forwards}
+h1 .row:nth-child(1){animation-delay:.4s}
+h1 .row:nth-child(2){animation-delay:.52s}
+h1 .row em{font-style:normal;color:var(--gold)}
+@keyframes heroRise{to{opacity:1;transform:none}}
+.hero-sub{max-width:52ch;font-size:clamp(1rem,1.4vw,1.2rem);color:rgba(251,248,241,.92);opacity:0;animation:heroRise 1s .72s cubic-bezier(.22,1,.36,1) forwards}
+.hero-actions{display:flex;align-items:center;gap:1.8rem;margin-top:2rem;flex-wrap:wrap;opacity:0;animation:heroRise 1s .88s cubic-bezier(.22,1,.36,1) forwards}
+.btn-gold{
+  font-family:var(--ff-mono);font-weight:600;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+  background:var(--gold);color:var(--bran);text-decoration:none;
+  padding:1em 1.7em;border-radius:2px;
+  transition:transform .2s ease,box-shadow .2s ease;
+  box-shadow:0 0 0 0 rgba(250,208,24,.0);
+}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(250,208,24,.28)}
+.hero-call{font-family:var(--ff-mono);font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--flour);text-decoration:none;border-bottom:1.5px solid var(--gold);padding-bottom:.25em}
+.hero-call:hover{color:var(--gold)}
+.hero-stamp{
+  position:absolute;right:var(--pad);bottom:clamp(3.2rem,7vh,5.5rem);z-index:2;
+  font-family:var(--ff-mono);font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;
+  color:rgba(251,248,241,.75);text-align:right;line-height:2;display:none;
+}
+@media (min-width:1000px){.hero-stamp{display:block}}
+
+/* ---------- marquee ---------- */
+.marquee{background:var(--gold);border-top:3px solid var(--bran);border-bottom:3px solid var(--bran);overflow:hidden;padding:.85rem 0}
+.marquee-track{display:flex;gap:3.2rem;width:max-content;animation:scroll 46s linear infinite;font-family:var(--ff-mono);font-weight:600;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;white-space:nowrap}
+.marquee-track span::after{content:"✶";margin-left:3.2rem;color:var(--stamp)}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* ---------- sections ---------- */
+section{padding:clamp(4rem,9vw,7.5rem) var(--pad)}
+.wrap{max-width:var(--max);margin:0 auto}
+.two-col{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2.4rem,5vw,5rem);align-items:center}
+@media (max-width:880px){.two-col{grid-template-columns:1fr}}
+.photo{position:relative;border-radius:3px;overflow:hidden;background:#E8E2D4}
+.photo img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.22,1,.36,1)}
+.photo:hover img{transform:scale(1.035)}
+.photo figcaption{
+  position:absolute;left:0;bottom:0;
+  font-family:var(--ff-mono);font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;
+  background:var(--bran);color:var(--flour);padding:.55em 1em;border-top-right-radius:3px;
+}
+.photo.tall{aspect-ratio:4/5}.photo.wide{aspect-ratio:16/10}.photo.sq{aspect-ratio:1/1}
+
+/* founded band */
+.founded{background:var(--bran);color:var(--flour)}
+.founded .display{color:var(--flour)}
+.founded .lede{color:rgba(251,248,241,.85)}
+.founded-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem;margin-top:3.5rem;border-top:1px solid rgba(251,248,241,.18);padding-top:2.6rem}
+.founded-grid .num{font-family:var(--ff-display);font-size:clamp(2rem,3.6vw,3rem);color:var(--gold);line-height:1}
+.founded-grid .lab{font-family:var(--ff-mono);font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(251,248,241,.65);margin-top:.7em}
+@media (max-width:680px){.founded-grid{grid-template-columns:1fr;gap:1.8rem}}
+
+/* about collage */
+.collage{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(.8rem,1.6vw,1.4rem);margin-top:3rem}
+.collage .photo:nth-child(1){grid-column:1/6;aspect-ratio:4/5}
+.collage .photo:nth-child(2){grid-column:6/13;aspect-ratio:16/10;align-self:end}
+.collage .photo:nth-child(3){grid-column:1/8;aspect-ratio:16/10}
+.collage .photo:nth-child(4){grid-column:8/13;aspect-ratio:4/5;align-self:start}
+@media (max-width:680px){.collage .photo{grid-column:1/13!important;aspect-ratio:4/3!important}}
+
+.mission{
+  margin-top:4rem;border-left:6px solid var(--gold);
+  padding:1.6rem 2rem;background:rgba(250,208,24,.07);
+  font-size:clamp(1.05rem,1.5vw,1.3rem);font-style:italic;max-width:70ch;
+}
+.mission .who{font-family:var(--ff-mono);font-style:normal;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--chaff);margin-top:1em}
+
+/* ---------- products ---------- */
+.products{background:#F3EDDE;border-top:3px solid var(--bran)}
+.cat-tabs{display:flex;flex-wrap:wrap;gap:.6rem;margin:2.4rem 0 2rem}
+.cat-tabs button{
+  font-family:var(--ff-mono);font-size:.7rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;
+  background:transparent;border:1.5px solid var(--bran);color:var(--bran);
+  padding:.7em 1.2em;border-radius:2px;cursor:pointer;
+  transition:background .18s ease,color .18s ease,transform .18s ease;
+}
+.cat-tabs button:hover{transform:translateY(-1px)}
+.cat-tabs button.on{background:var(--bran);color:var(--gold)}
+.cat-panel{display:none}
+.cat-panel.on{display:block;animation:fadeUp .45s cubic-bezier(.22,1,.36,1)}
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.prod{border-top:1px solid var(--line)}
+.prod:last-child{border-bottom:1px solid var(--line)}
+.prod summary{
+  list-style:none;display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:1.2rem;
+  padding:1.25rem .4rem;cursor:pointer;transition:background .18s ease,padding-left .18s ease;
+}
+.prod summary::-webkit-details-marker{display:none}
+.prod summary:hover{background:rgba(250,208,24,.12);padding-left:1rem}
+.prod h4{font-family:var(--ff-display);font-weight:400;font-size:clamp(1rem,1.5vw,1.25rem);text-transform:uppercase;letter-spacing:.01em}
+.prod .tag{font-family:var(--ff-mono);font-size:.62rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--chaff);white-space:nowrap}
+.prod .plus{font-family:var(--ff-mono);font-size:1.1rem;font-weight:600;width:1.4em;height:1.4em;border:1.5px solid var(--bran);border-radius:50%;display:grid;place-items:center;transition:transform .3s ease,background .2s ease,color .2s ease}
+.prod[open] .plus{transform:rotate(45deg);background:var(--bran);color:var(--gold)}
+.prod .body{padding:0 .4rem 1.6rem;max-width:75ch;color:#3A3328}
+.prod .body p+p{margin-top:.8em}
+@media (max-width:680px){.prod summary{grid-template-columns:1fr auto}.prod .tag{display:none}}
+.cert-row{display:flex;flex-wrap:wrap;gap:1rem;margin-top:2.6rem}
+.cert-chip{
+  display:inline-flex;align-items:center;gap:.7em;text-decoration:none;
+  font-family:var(--ff-mono);font-size:.7rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;
+  border:1.5px solid var(--bran);padding:.8em 1.2em;border-radius:2px;background:var(--flour);
+  transition:background .18s ease,transform .18s ease;
+}
+.cert-chip:hover{background:var(--gold);transform:translateY(-2px)}
+.note-organic{font-family:var(--ff-mono);font-size:.74rem;letter-spacing:.06em;color:var(--stamp);margin-top:1.4rem}
+
+/* ---------- quality ---------- */
+.quality .two-col{align-items:start}
+.lotcard{
+  background:var(--bran);color:var(--flour);border-radius:4px;
+  padding:clamp(1.6rem,3vw,2.6rem);position:sticky;top:110px;
+}
+.lotcard .eyebrow{color:var(--gold)}
+.lotnum{display:flex;gap:.18em;margin:1.4rem 0 1.6rem;flex-wrap:wrap}
+.lotseg{
+  font-family:var(--ff-mono);font-weight:600;font-size:clamp(1.4rem,2.6vw,2.1rem);
+  padding:.25em .3em;border-radius:3px;cursor:pointer;border:1.5px dashed transparent;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+.lotseg:hover,.lotseg.hot{background:var(--gold);color:var(--bran);border-color:var(--bran)}
+.lotseg[data-k="date"]{color:#F4DE8B}.lotseg[data-k="prod"]{color:#9FD0A8}.lotseg[data-k="blend"]{color:#E8A18F}
+.lotread{min-height:5.4em;font-size:.95rem;line-height:1.55;color:rgba(251,248,241,.88);border-top:1px solid rgba(251,248,241,.2);padding-top:1.1rem}
+.lotread b{color:var(--gold)}
+.faq{border-top:1px solid var(--line)}
+.faq:last-of-type{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.1rem .2rem;cursor:pointer;font-family:var(--ff-mono);font-size:.82rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.2rem;transition:transform .3s ease}
+.faq[open] summary::after{transform:rotate(45deg)}
+.faq .body{padding:0 .2rem 1.4rem;color:#3A3328;max-width:72ch}
+
+/* ---------- reviews ---------- */
+.reviews{background:var(--gold);border-top:3px solid var(--bran);border-bottom:3px solid var(--bran)}
+.reviews .display,.reviews .eyebrow{color:var(--bran)}
+.review-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:clamp(1.2rem,2.5vw,2rem);margin-top:3rem}
+.review{
+  background:var(--flour);border:1.5px solid var(--bran);border-radius:4px;
+  padding:1.8rem 1.7rem 1.5rem;display:flex;flex-direction:column;gap:1.1rem;
+  box-shadow:5px 5px 0 var(--bran);
+  transition:transform .22s ease,box-shadow .22s ease;
+}
+.review:hover{transform:translate(-3px,-3px);box-shadow:8px 8px 0 var(--bran)}
+.review q{font-size:1.08rem;line-height:1.5;quotes:"\201C" "\201D"}
+.review q::before{display:block;font-family:var(--ff-display);font-size:2.2rem;line-height:.5;color:var(--stamp);margin-bottom:.4em}
+.review cite{font-family:var(--ff-mono);font-style:normal;font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;color:var(--chaff);margin-top:auto}
+
+/* ---------- field to table ---------- */
+.field{background:var(--bran);color:var(--flour);text-align:left}
+.field .quote{
+  font-family:var(--ff-display);font-weight:400;
+  font-size:clamp(1.5rem,3.4vw,2.7rem);line-height:1.18;text-transform:uppercase;max-width:24ch;
+}
+.field .quote em{font-style:normal;color:var(--gold)}
+.field p{color:rgba(251,248,241,.85);max-width:66ch}
+
+/* ---------- contact ---------- */
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(2.4rem,5vw,5rem);margin-top:2.8rem}
+@media (max-width:880px){.contact-grid{grid-template-columns:1fr}}
+.c-block{border-top:3px solid var(--bran);padding-top:1.4rem;margin-bottom:2.2rem}
+.c-block .lab{font-family:var(--ff-mono);font-size:.66rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--chaff);margin-bottom:.7em}
+.c-block .big{font-size:clamp(1.15rem,1.9vw,1.5rem);line-height:1.45}
+.c-block a{text-decoration:none;border-bottom:2px solid var(--gold)}
+.c-block a:hover{background:var(--gold)}
+.hours{width:100%;border-collapse:collapse;font-size:.95rem}
+.hours td{padding:.65em .2em;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;font-family:var(--ff-mono);font-size:.8rem;letter-spacing:.06em}
+.hours tr.today td{background:rgba(250,208,24,.18);font-weight:600}
+.hours .closed{color:var(--stamp)}
+
+/* ---------- footer ---------- */
+footer{background:var(--bran);color:var(--flour);padding:3.5rem var(--pad) 2.2rem;border-top:6px solid var(--gold)}
+.f-grid{max-width:var(--max);margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:2.5rem}
+@media (max-width:880px){.f-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.f-grid{grid-template-columns:1fr}}
+.f-grid h5{font-family:var(--ff-mono);font-size:.66rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:1.1em}
+.f-grid ul{list-style:none}
+.f-grid li{margin:.55em 0}
+.f-grid a{color:rgba(251,248,241,.85);text-decoration:none;font-size:.92rem}
+.f-grid a:hover{color:var(--gold)}
+.f-brand img{height:64px;margin-bottom:1rem;background:var(--flour);border-radius:4px;padding:.4rem}
+.f-brand p{color:rgba(251,248,241,.65);font-size:.9rem;max-width:34ch}
+.f-bottom{max-width:var(--max);margin:3rem auto 0;border-top:1px solid rgba(251,248,241,.18);padding-top:1.4rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-family:var(--ff-mono);font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(251,248,241,.55)}
+</style>
+</head>
+<body>
+
+<!-- top utility line -->
+<div class="topline">
+  <span>Certified Organic &middot; Certified Kosher &middot; Grower-Owned</span>
+  <span class="tl-right">
+    <span>Marienthal, Kansas — the High Plains</span>
+    <a href="tel:18002328533">Toll Free (800) 232-8533</a>
+  </span>
+</div>
+
+<!-- header -->
+<header class="site">
+  <div class="nav">
+    <a class="brand" href="#top" aria-label="Heartland Mill home">
+      <img src="https://heartlandmill.com/cdn/shop/files/heartland_logo_700x.png?v=1613747670" alt="Heartland Mill logo" onerror="this.style.display='none'">
+      <span class="brand-name"><b>Heartland Mill</b><span>Est. 1985 &middot; Marienthal, KS</span></span>
+    </a>
+    <nav class="main" id="mainnav" aria-label="Main">
+      <ul>
+        <li><a href="#company">The Company</a></li>
+        <li><a href="#story">Our Story</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#quality">Quality</a></li>
+        <li><a href="#reviews">Bakers Say</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="nav-cta" href="tel:16203794472">Call the Mill</a>
+    <button class="menu-btn" id="menubtn" aria-expanded="false" aria-controls="mainnav">Menu</button>
+  </div>
+</header>
+
+<!-- hero -->
+<section class="hero" id="top" style="padding:0">
+  <video autoplay muted loop playsinline poster="https://d8j0ntlcm91z4.cloudfront.net/user_39WvHiXO5NyCxFX1MGnOtSpN3gs/hf_20260611_060309_cf76ee8d-cfe9-4396-8b05-33c43522b463.png">
+    <source src="https://d8j0ntlcm91z4.cloudfront.net/user_39WvHiXO5NyCxFX1MGnOtSpN3gs/hf_20260611_060244_3bb02696-34ca-486f-b1de-b8e24ec5b721.mp4" type="video/mp4">
+  </video>
+  <div class="hero-inner">
+    <span class="eyebrow">Certified organic &middot; grower-owned since 1985 &middot; Marienthal, Kansas</span>
+    <h1>
+      <span class="row">The farmer&rsquo;s wheat.</span>
+      <span class="row"><em>The baker&rsquo;s flour.</em></span>
+    </h1>
+    <p class="hero-sub">Hard red winter wheat from the High Plains, milled by the people who grow it. Roller-milled bread flours, stone-ground whole wheat, heritage Turkey wheat, rye, spelt, cornmeal and oats — tested in our lab, proven in your oven.</p>
+    <div class="hero-actions">
+      <a class="btn-gold" href="#products">See the flours</a>
+      <a class="hero-call" href="tel:18002328533">Or call (800) 232-8533</a>
+    </div>
+  </div>
+  <div class="hero-stamp">Lot 06112-6 &middot; Hwy 96<br>Wichita County, Kansas<br>67863-6368</div>
+</section>
+
+<!-- marquee -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Unbleached All Purpose</span><span>Strong Bread Flour</span><span>Baker&rsquo;s Patent</span><span>Golden Buffalo</span><span>Whole Wheat</span><span>Whole White Wheat</span><span>Turkey Wheat</span><span>Whole Rye</span><span>Light Rye</span><span>Semolina</span><span>Whole Spelt</span><span>Yellow Cornmeal</span><span>Blue Cornmeal</span><span>Rolled Oats</span>
+    <span>Unbleached All Purpose</span><span>Strong Bread Flour</span><span>Baker&rsquo;s Patent</span><span>Golden Buffalo</span><span>Whole Wheat</span><span>Whole White Wheat</span><span>Turkey Wheat</span><span>Whole Rye</span><span>Light Rye</span><span>Semolina</span><span>Whole Spelt</span><span>Yellow Cornmeal</span><span>Blue Cornmeal</span><span>Rolled Oats</span>
+  </div>
+</div>
+
+<!-- the farmer owned company -->
+<section class="founded" id="company">
+  <div class="wrap">
+    <div class="two-col">
+      <div>
+        <span class="lot rv-stamp">Founded 1985 &middot; Wichita County</span>
+        <h2 class="display rv">The farmer-owned company</h2>
+        <p class="lede rv d1">We founded Heartland Mill in 1985 to supply home and professional bakers with quality flour and to provide organic growers a market for their high quality grain. Our paired goals were to foster the High Plains community of regenerative farmers building a sustainable agriculture — and to offer eaters superior, wholesome grain and flour.</p>
+        <p class="rv d2" style="margin-top:1.2em;color:rgba(251,248,241,.8)">More than 35 years later, we connect new generations of farmers and eaters, and we continue to support agricultural systems that help create and preserve healthy soils and clean water.</p>
+      </div>
+      <figure class="photo tall rv d2">
+        <img src="https://heartlandmill.com/cdn/shop/files/IMG_3634_web_900x.jpg?v=1631914696" alt="At the Heartland Mill facility in Marienthal, Kansas" loading="lazy">
+        <figcaption>The mill &middot; Marienthal, KS</figcaption>
+      </figure>
+    </div>
+    <div class="founded-grid">
+      <div class="rv"><div class="num" data-count="1985">1985</div><div class="lab">Year the growers founded the mill</div></div>
+      <div class="rv d1"><div class="num">100%</div><div class="lab">Certified organic &amp; certified kosher products</div></div>
+      <div class="rv d2"><div class="num">11–12.5%</div><div class="lab">Protein range, roller-milled bread flours</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- certified organic strip -->
+<section>
+  <div class="wrap two-col">
+    <figure class="photo wide rv">
+      <img src="https://heartlandmill.com/cdn/shop/files/IMG_3147_web_900x.jpg?v=1631914696" alt="Certified organic grain at Heartland Mill" loading="lazy">
+      <figcaption>Certified organic &middot; field to bag</figcaption>
+    </figure>
+    <div>
+      <span class="lot rv-stamp">Why organic</span>
+      <h2 class="display rv">Certified organic, on purpose</h2>
+      <p class="rv d1">We grow and buy certified organic wheat because we believe that organic farming will help to preserve the quality of our soils and water and to maintain the health of our rural communities.</p>
+      <p class="rv d2">We produce and sell certified organic flour because we believe that our ultimate customer — the bread eater — expects and deserves the safest and most healthful food possible, as well as an opportunity to choose an agriculture that fosters human and natural communities.</p>
+      <div class="kicker-rule rv d3"></div>
+    </div>
+  </div>
+</section>
+
+<!-- our story -->
+<section id="story" style="padding-top:0">
+  <div class="wrap">
+    <span class="lot rv-stamp">Our story &middot; western Kansas</span>
+    <h2 class="display rv">Fields of grain<br>to the horizon</h2>
+    <div class="two-col" style="align-items:start">
+      <div>
+        <p class="lede rv d1"><strong>Heartland Mill, Inc. is a grower-owned business located in Marienthal, Wichita County, Kansas.</strong> Our owners and other suppliers grow a diversity of certified organic crops, but Hard Red Winter Wheat is our and their mainstay. The rich soil and the climate of the High Plains contribute to the production of some of the world&rsquo;s very best wheat for making bread.</p>
+        <p class="rv d2">Here in western Kansas, spring storms blow across the plains and bring vital moisture. Our growers rely on generations of experience and the latest improvements in organic agriculture to grow their crops. We have long been developing relationships with farmers who grow grain to the exacting standards of our customers and our third-party certifying body. These men and women are the foundation of our quality — their knowledge, experience, and hard work are evident in every bag of Heartland flour and in the outstanding baked goods of our customers.</p>
+      </div>
+      <div>
+        <p class="rv d2"><strong style="font-family:var(--ff-mono);font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--chaff)">Our wheat varieties</strong></p>
+        <p class="rv d3">Our wheat varieties are selected and bred to produce good crops under the unpredictable and sometimes harsh conditions of the Bread Basket. These same wheats must also mill into good flour and bake into good bread of diverse sorts — from sandwich loaves to ciabatta, from 100% whole wheat to creamy-white baguettes. There are wheats that do well in the field but not in the bakery, and vice versa. We look for wheat that performs well in both field and oven.</p>
+      </div>
+    </div>
+    <div class="collage">
+      <figure class="photo rv"><img src="https://heartlandmill.com/cdn/shop/files/image00002_1400x.jpg?v=1621433752" alt="Heartland Mill farms and facility" loading="lazy"><figcaption>From the farms that own the mill</figcaption></figure>
+      <figure class="photo rv d1"><img src="https://heartlandmill.com/cdn/shop/files/image00003_1400x.jpg?v=1621434392" alt="High Plains wheat country, western Kansas" loading="lazy"><figcaption>High Plains wheat country</figcaption></figure>
+      <figure class="photo rv d1"><img src="https://heartlandmill.com/cdn/shop/files/image00007_1400x.jpg?v=1621433822" alt="At Heartland Mill, Marienthal" loading="lazy"><figcaption>Marienthal, Wichita County</figcaption></figure>
+      <figure class="photo rv d2"><img src="https://heartlandmill.com/cdn/shop/files/image00012_1400x.jpg?v=1621434496" alt="Heartland Mill operations" loading="lazy"><figcaption>Wheat in, flour out</figcaption></figure>
+    </div>
+    <blockquote class="mission rv">
+      &ldquo;We are a farmer-owned company that develops ethical partnerships with organic farmers to provide quality grains, commodities and foods, processed and marketed with integrity by dedicated personnel. The company will pursue sustainable growth to benefit the Earth and the health of all people and communities.&rdquo;
+      <div class="who">Mission &amp; vision &middot; Heartland Mill, Inc.</div>
+    </blockquote>
+  </div>
+</section>
+
+<!-- products -->
+<section class="products" id="products">
+  <div class="wrap">
+    <span class="lot rv-stamp">The product list &middot; complete</span>
+    <h2 class="display rv">Every flour we mill</h2>
+    <p class="lede rv d1">All products are certified organic unless otherwise marked, and all are certified kosher. Our stone mills run virtually every day, so you can be assured of a fresh product — and every certified organic grain is available whole as well as milled.</p>
+
+    <div class="cat-tabs rv d2" role="tablist" aria-label="Product categories">
+      <button class="on" data-cat="roller" role="tab" aria-selected="true">Unbleached Roller-Milled</button>
+      <button data-cat="stone" role="tab" aria-selected="false">Stone Ground Whole Wheat</button>
+      <button data-cat="heritage" role="tab" aria-selected="false">Heritage Turkey Wheat</button>
+      <button data-cat="rye" role="tab" aria-selected="false">Stone-Ground Rye</button>
+      <button data-cat="other" role="tab" aria-selected="false">Other Flours, Meals &amp; Oats</button>
+    </div>
+
+    <!-- roller milled -->
+    <div class="cat-panel on" data-panel="roller">
+      <details class="prod" open>
+        <summary><h4>All Purpose Flour — UBUE &amp; UBAP</h4><span class="tag">~11% protein &middot; roller-milled</span><span class="plus">+</span></summary>
+        <div class="body">
+          <p>Heartland Mill&rsquo;s two &ldquo;UB&rdquo; flours are very much alike, being milled from the same wheat blends. <strong>UBUE</strong> (unbleached, unenriched) contains nothing but roller-milled, refined wheat flour. <strong>UBAP</strong> is this same flour with the addition of malted (sprouted and dried) barley flour to adjust the alpha-amylase level — enhancing fermentation, flavor, and crust coloration.</p>
+          <p>For chemically leavened products, breads with higher added sweeteners, or if you add your own diastatic malt at the mixer, UBUE will perform well. Many yeast-risen breads, sourdoughs, and pains au levain are improved by the malted UBAP — most lean, artisan-style doughs require malted flour for peak performance. Both also work well for yeast-risen pastries and sweet doughs, plus cookies, quick breads, and desserts.</p>
+        </div>
+      </details>
+      <details class="prod">
+        <summary><h4>Strong Bread Flour</h4><span class="tag">~12.5% protein &middot; unmalted</span><span class="plus">+</span></summary>
+        <div class="body">
+          <p>Ideal when your dough needs extra strength. We recommend it in combination with rye flour and in multi-grain loaves; any bread that undergoes extremely long fermentation — like San Francisco sourdough — will benefit from it. It also works well for most sandwich-style pan breads.</p>
+          <p>While many flours in this protein range are milled from northern hard spring wheat, Heartland&rsquo;s is predominately hard winter wheat grown by farmers in our region of the High Plains of western Kansas. Neither enriched nor malted.</p>
+        </div>
+      </details>
+      <details class="prod">
+        <summary><h4>Baker&rsquo;s Patent</h4><span class="tag">Lower ash &middot; finer refinement</span><span class="plus">+</span></summary>
+        <div class="body">
+          <p>A slightly more refined product than our UBUE. Milled from hard red winter wheat, but — due to different milling techniques — slightly lower in protein and ash than either UBUE or UBAP. Ideal for finer loaf breads, yeast-risen pastries, and laminated dough.</p>
+        </div>
+      </details>
+    </div>
+
+    <!-- stone ground -->
+    <div class="cat-panel" data-panel="stone">
+      <details class="prod" open>
+        <summary><h4>Whole Wheat Flour</h4><span class="tag">Hard red winter &middot; stone-ground</span><span class="plus">+</span></summary>
+        <div class="body"><p>Milled on natural stone mills from a blend of our strongest hard red wheats. Like any true whole wheat flour, nothing is added nor removed — nothing here except what&rsquo;s naturally in the wheat, and all of that. Our mills run virtually every day, so you can be assured of a fresh product.</p></div>
+      </details>
+      <details class="prod">
+        <summary><h4>Whole White Wheat Flour</h4><span class="tag">Sweeter &middot; lighter bran</span><span class="plus">+</span></summary>
+        <div class="body"><p>Contains the entire wheat kernel and must meet the same high quality and performance standards as our regular whole wheat. Whole white wheat has a somewhat sweeter flavor and a lighter-colored bran layer than hard red wheat flour.</p></div>
+      </details>
+      <details class="prod">
+        <summary><h4>Golden Buffalo</h4><span class="tag">High extraction &middot; the famous one</span><span class="plus">+</span></summary>
+        <div class="body">
+          <p>Milled from the same blend of high protein wheat as our whole wheat flour. Our millers grind it with specially dressed stones, then run it over a fine mesh sieve — separating the coarsest flakes of bran, leaving the germ and the finer bran in the flour. Rich in flavor and nutrition, but yielding a lighter colored, sweeter loaf than whole wheat.</p>
+          <p>To a world that sees everything in terms of brown and white, we offer a beige alternative. Bakers combine Golden Buffalo with our roller-milled white flour to produce loaves like those of French villages of centuries past.</p>
+        </div>
+      </details>
+      <details class="prod">
+        <summary><h4>Whole Wheat Pastry Flour</h4><span class="tag">Low protein &middot; winter wheat</span><span class="plus">+</span></summary>
+        <div class="body"><p>Stone-ground from low protein winter wheat, with all the germ and bran of the grain. Its coarser texture and rich, wheat-y flavor enhance healthful baked products where high gluten content is not required — cookies, crackers, muffins, scones, and quick breads.</p></div>
+      </details>
+    </div>
+
+    <!-- heritage -->
+    <div class="cat-panel" data-panel="heritage">
+      <details class="prod" open>
+        <summary><h4>Stone Ground Whole Wheat — Turkey</h4><span class="tag">Heirloom &middot; 100% whole grain</span><span class="plus">+</span></summary>
+        <div class="body"><p>100% whole grain flour milled from heirloom Turkey wheat on our natural stone mills.</p></div>
+      </details>
+      <details class="prod">
+        <summary><h4>Bolted Turkey Wheat Flour</h4><span class="tag">Sifted &middot; heirloom</span><span class="plus">+</span></summary>
+        <div class="body"><p>Milled from the same heirloom wheat as the whole wheat flour, on the same stone mills, then sifted to remove the coarsest bran particles. Essentially our Golden Buffalo — but milled from heirloom Turkey wheat.</p></div>
+      </details>
+      <details class="prod">
+        <summary><h4>Type 65 Turkey Flour</h4><span class="tag">French classification &middot; roller-milled</span><span class="plus">+</span></summary>
+        <div class="body"><p>&ldquo;Type 65&rdquo; refers to the ash level of the flour, based on the French system of classifying flours. A roller-milled flour only slightly less refined than our All Purpose. Unmalted, containing only heirloom Turkey wheat.</p></div>
+      </details>
+    </div>
+
+    <!-- rye -->
+    <div class="cat-panel" data-panel="rye">
+      <details class="prod" open>
+        <summary><h4>Whole Rye Flour (&ldquo;Rye Graham&rdquo;)</h4><span class="tag">Entire rye berry &middot; stone-ground</span><span class="plus">+</span></summary>
+        <div class="body"><p>Stone ground, containing the entire rye berry. This full-flavored flour is ideal for dark rye breads and for the production of natural rye starters and sours. While not the same as conventional &ldquo;dark rye,&rdquo; it can often be substituted in rye bread formulas — and will yield superior results.</p></div>
+      </details>
+      <details class="prod">
+        <summary><h4>Light Rye Flour</h4><span class="tag">Replaces medium rye</span><span class="plus">+</span></summary>
+        <div class="body"><p>Milled from the same high quality grain as our Whole Rye. As with Golden Buffalo, we remove only the coarsest bran — a flour of finer texture, lighter flavor and color. We recommend it as the primary rye flour in lighter rye breads; best used to replace conventional &ldquo;medium rye flour.&rdquo;</p></div>
+      </details>
+    </div>
+
+    <!-- other -->
+    <div class="cat-panel" data-panel="other">
+      <details class="prod" open>
+        <summary><h4>Semolina &amp; Durum Patent Flour</h4><span class="tag">Northern-grown durum</span><span class="plus">+</span></summary>
+        <div class="body"><p>Two certified organic durum wheat products, milled from the same northern-grown durum. Semolina is coarser and typically used in Italian-style pasta. Durum Patent is slightly more refined (lower ash) and finer in texture. Both can be used in semolina breads, depending on the formula and the baker&rsquo;s preference.</p></div>
+      </details>
+      <details class="prod">
+        <summary><h4>Whole Spelt Flour</h4><span class="tag">100% whole &middot; specially dressed stones</span><span class="plus">+</span></summary>
+        <div class="body"><p>Milled on our own specially dressed stones from grain with the best baking quality. Due to genetic differences between spelt and most &ldquo;modern&rdquo; wheats, spelt has less strength, less mixing tolerance, and a lower absorption level than hard red or hard white whole wheat — the baker must make accommodations in formulas and processes.</p></div>
+      </details>
+      <details class="prod">
+        <summary><h4>Yellow Cornmeal</h4><span class="tag">Stone-milled &middot; food-grade varieties</span><span class="plus">+</span></summary>
+        <div class="body"><p>Stone-milled from selected food-grade varieties — decidedly sweet in flavor, distinctly yellow in color. Ideal for cornbread and muffins, and in combination with wheat and rye flours in yeast and levain risen breads. Artisan bakers choose it to dust peels and proofing boards to keep loaves from sticking.</p></div>
+      </details>
+      <details class="prod">
+        <summary><h4>Blue Cornmeal</h4><span class="tag">Open-pollinated &middot; Southwest native</span><span class="plus">+</span></summary>
+        <div class="body"><p>Milled from an open-pollinated blue flour corn selected from traditional Southwest native varieties. Because of its unique starch characteristics, baked products made with our blue cornmeal come out especially light and tender.</p></div>
+      </details>
+      <details class="prod">
+        <summary><h4>Oat, Millet &amp; Barley Flour</h4><span class="tag">Hulled shortly before milling</span><span class="plus">+</span></summary>
+        <div class="body"><p>We hull our oat groats and millet shortly before milling into flour to preserve flavor and nutrition. Oat flour, with wheat flour, lends moistness to bread — helping it stay fresh longer. Millet lends its unique crunchiness. Barley flour gives breads a rich &ldquo;cakey-ness.&rdquo;</p></div>
+      </details>
+      <details class="prod">
+        <summary><h4>Rolled Oats, Steel Cut Oats &amp; Whole Oat Groats</h4><span class="tag">Three thicknesses of rolled</span><span class="plus">+</span></summary>
+        <div class="body"><p>A healthful addition to many bakery items, from cookies and muffins to multi-grain breads. Rolled oats come in three thicknesses: old-fashioned, regular, and quick. Whole oat groats are hulled, heat-stabilized oat kernels — and our steel-cut oats are these same groats cut into smaller pieces.</p></div>
+      </details>
+    </div>
+
+    <div class="cert-row rv">
+      <a class="cert-chip" href="https://heartlandmill.com/pages/products" target="_blank" rel="noopener">⬇ Organic Certificate</a>
+      <a class="cert-chip" href="https://heartlandmill.com/pages/products" target="_blank" rel="noopener">⬇ Kosher Certificate</a>
+      <a class="cert-chip" href="https://cdn.shopify.com/s/files/1/0304/1578/1947/files/new_Flour_Quality_SPREADSHEET_08-07-23.pdf?v=1691778558" target="_blank" rel="noopener">⬇ Recent Lab Data Report</a>
+    </div>
+    <p class="note-organic">✶ All products certified organic unless otherwise marked. All products certified kosher.</p>
+  </div>
+</section>
+
+<!-- generated visuals band -->
+<section style="padding-top:clamp(2.5rem,5vw,4rem);padding-bottom:clamp(2.5rem,5vw,4rem)">
+  <div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:clamp(.8rem,1.6vw,1.4rem)">
+    <figure class="photo sq rv"><img src="https://d8j0ntlcm91z4.cloudfront.net/user_39WvHiXO5NyCxFX1MGnOtSpN3gs/hf_20260611_060254_fa45ae40-0654-46b9-a860-58e1d1c1b7f4.png" alt="Unbleached and stone-ground whole wheat flour on a baker's table" loading="lazy"><figcaption>Roller-milled &amp; stone-ground</figcaption></figure>
+    <figure class="photo sq rv d1"><img src="https://d8j0ntlcm91z4.cloudfront.net/user_39WvHiXO5NyCxFX1MGnOtSpN3gs/hf_20260611_060309_cf76ee8d-cfe9-4396-8b05-33c43522b463.png" alt="Hard red winter wheat kernels" loading="lazy"><figcaption>Hard red winter wheat</figcaption></figure>
+    <figure class="photo sq rv d2"><img src="https://d8j0ntlcm91z4.cloudfront.net/user_39WvHiXO5NyCxFX1MGnOtSpN3gs/hf_20260611_060317_8cca36dd-3df4-41c2-a530-237cae7c46b7.png" alt="Stone mill with fresh flour" loading="lazy"><figcaption>The stones run daily</figcaption></figure>
+    <figure class="photo sq rv d3"><img src="https://d8j0ntlcm91z4.cloudfront.net/user_39WvHiXO5NyCxFX1MGnOtSpN3gs/hf_20260611_060302_60d3c092-5d42-45c8-8ee3-e38c2c7d82b7.png" alt="Baker scoring a sourdough boule" loading="lazy"><figcaption>Proven in the oven</figcaption></figure>
+  </div>
+</section>
+
+<!-- quality -->
+<section class="quality" id="quality" style="padding-top:0">
+  <div class="wrap">
+    <span class="lot rv-stamp">Quality &amp; technical information</span>
+    <h2 class="display rv">We test it. We publish it.<br>You can read it.</h2>
+    <p class="lede rv d1">Our grain and flour is tested numerous times between harvest and sale of the finished flour. The most useful data goes straight to our bakery customers — protein, moisture, ash, falling number, damaged starch, Alveograph and Consistograph results. Want more detail, or data on a lot not listed? Email our <a href="mailto:tleonard642@gmail.com" style="border-bottom:2px solid var(--gold);text-decoration:none">director of technical services</a>.</p>
+
+    <div class="two-col" style="margin-top:3rem">
+      <div>
+        <details class="faq" open><summary>Protein</summary><div class="body"><p>The percent, by weight, of the flour that is protein — assuming, for uniformity, 14% moisture. We use NIR (Near Infra-Red) analysis because it&rsquo;s quick, easy, and accurate.</p></div></details>
+        <details class="faq"><summary>Moisture</summary><div class="body"><p>Determined on the same NIR equipment, often cross-checked with other NIR machines and with a balance oven.</p></div></details>
+        <details class="faq"><summary>Ash</summary><div class="body"><p>The mineral content of the flour — it correlates to the degree of refinement. The higher the ash percentage, the more bran is left in the flour. Our unbleached flours range from 0.44% for some runs of Baker&rsquo;s Patent to as high as 0.56% for some lots of unbleached all purpose. Stone-ground whole wheat and Golden Buffalo run considerably higher.</p></div></details>
+        <details class="faq"><summary>Falling Number (FN)</summary><div class="body"><p>Relates to alpha-amylase activity. A certain amount of enzyme activity is necessary for proper fermentation in biologically-risen breads; too much causes problems (sticky dough, for one). The lower the FN, the more enzymatically active the flour. Our malted all-purpose has organic malted barley flour added to bring the falling number into the &ldquo;ideal&rdquo; range. All other Heartland flours are unmalted — bakers using them should add their own malted barley flour for improved fermentation and crust color.</p></div></details>
+        <details class="faq"><summary>Damaged Starch</summary><div class="body"><p>When wheat is milled, some starch granules in the endosperm break — and damaged starch absorbs much more water than undamaged granules. Too little, and high-hydration doughs are hard to mix; too much, and the loaf may flatten at the end of proofing as excess water releases. Even within an acceptable range, performance is influenced by seemingly small differences: too little yields overly extensible doughs, too much and extensibility may become excessive.</p></div></details>
+        <details class="faq"><summary>Alveograph</summary><div class="body"><p>We watch strength (&ldquo;W&rdquo; in a Constant Hydration test, &ldquo;Fb&rdquo; in Adapted Hydration) and the balance between extensibility and tenacity (P/L, or T/A). A ratio between 0.70 and 1.0 gives a good balance. Some high-absorption High Plains flours show very good strength (~400) but appear short on extensibility in the CH test — simply adjusting test-dough water drops the ratio into the ideal range while strength stays well over 300. It&rsquo;s analogous to a baker adjusting water at the mixer to reach ideal consistency. Running both versions shows us how dough from a flour responds to different hydration levels.</p></div></details>
+        <details class="faq"><summary>Consistograph</summary><div class="body"><p>Used with the AH Alveograph; measures dough properties similar to a Farinograph. <em>TPrMax</em> is seconds to develop the dough; <em>Tol</em> is mixing tolerance in seconds; <em>PrMax Target</em> indicates test dough consistency; <em>Wa (14% mb)</em> is calculated absorption corresponding to a Farinograph. Comparing absorption across lots helps the baker adjust water for new shipments — other values are best used comparing lots subjected to the same test.</p></div></details>
+        <details class="faq"><summary>Chopin values &amp; whole grain flour</summary><div class="body"><p>The Chopin tests are designed for refined flours — but results from refined flours help predict performance of whole grain, stone-ground flours milled from the same wheat blend. We mill our organic stone ground whole wheat from the same blend as our Strong Bread flour: match the last four digits of a Strong Bread lot number with a whole wheat lot, and you may conclude they were milled from the same wheat.</p></div></details>
+      </div>
+
+      <div class="lotcard rv d2">
+        <span class="eyebrow">Signature skill: read your bag</span>
+        <h3 class="sub" style="color:var(--flour);margin-top:.6em">Decode a Heartland lot number</h3>
+        <div class="lotnum" aria-label="Interactive lot number 02180U9A0">
+          <span class="lotseg" data-k="date" tabindex="0">0</span><span class="lotseg" data-k="date" tabindex="0">2</span><span class="lotseg" data-k="date" tabindex="0">1</span><span class="lotseg" data-k="date" tabindex="0">8</span><span class="lotseg" data-k="date" tabindex="0">0</span><span class="lotseg" data-k="prod" tabindex="0">U</span><span class="lotseg" data-k="prod" tabindex="0">9</span><span class="lotseg" data-k="blend" tabindex="0">A</span><span class="lotseg" data-k="blend" tabindex="0">0</span>
+        </div>
+        <div class="lotread" id="lotread"><b>Tap or hover the digits.</b> Every Heartland bag carries a lot number you can read — date milled, product, and the exact wheat blend inside.</div>
+        <p style="margin-top:1.4rem;font-size:.82rem;color:rgba(251,248,241,.6);font-family:var(--ff-mono);letter-spacing:.04em">&ldquo;MED&rdquo; after the product ID = Meadowlark: wheat grown in relative proximity to the mill.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- reviews -->
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <span class="lot rv-stamp" style="border-color:var(--bran);color:var(--bran);background:rgba(34,26,18,.05)">Social proof &middot; in their words</span>
+    <h2 class="display rv">What bakers say</h2>
+    <div class="review-grid">
+      <figure class="review rv">
+        <q>For a high extraction flour, the Golden Buffalo is pretty much a standard.</q>
+        <cite>Baker &middot; The Fresh Loaf community</cite>
+      </figure>
+      <figure class="review rv d1">
+        <q>It&rsquo;s very flavorful, and has a nice kind of heirloom feel to it.</q>
+        <cite>Home baker, on Golden Buffalo &middot; The Fresh Loaf</cite>
+      </figure>
+      <figure class="review rv d2">
+        <q>I used it for Hamelman&rsquo;s Pointe-a-Calliere Miche, and the bread was fabulous!</q>
+        <cite>Baker &middot; The Fresh Loaf community</cite>
+      </figure>
+      <figure class="review rv d3">
+        <q>It works great as, well, strong bread flour.</q>
+        <cite>On Heartland Strong Bread Flour &middot; The Fresh Loaf</cite>
+      </figure>
+      <figure class="review rv d4">
+        <q>The knowledgeable staff and vast array of local grains make it a worthwhile visit.</q>
+        <cite>Visitor summary &middot; 4.8★, 53 Google ratings</cite>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- field to table -->
+<section class="field">
+  <div class="wrap two-col">
+    <div>
+      <span class="eyebrow rv" style="color:var(--gold)">Field to table</span>
+      <p class="quote rv d1" style="margin-top:1rem">&ldquo;When the bread is good, <em>life&rsquo;s pretty good, too.</em>&rdquo;</p>
+    </div>
+    <div>
+      <p class="rv d2">At the mill, wheat is transformed from a farmer&rsquo;s crop to a baker&rsquo;s ingredient. The closer these two ends of the bread line work, the better the wheat, the flour, and the bread. It has been said that &ldquo;when the bread is bad, the whole life is bad&rdquo; — the converse is also true.</p>
+      <p class="rv d3">At Heartland we strive to close the distance between High Plains wheat farmers and craft bakers everywhere, and to contribute in our small way to better bread and better life for farmers, bakers, and everyday bread eaters.</p>
+      <a class="btn-gold rv d4" href="#contact" style="display:inline-block;margin-top:1.8rem">Talk to the mill</a>
+    </div>
+  </div>
+</section>
+
+<!-- contact -->
+<section id="contact">
+  <div class="wrap">
+    <span class="lot rv-stamp">Contact &middot; 904 Hwy 96</span>
+    <h2 class="display rv">Find the mill</h2>
+    <div class="contact-grid">
+      <div>
+        <div class="c-block rv">
+          <div class="lab">Address</div>
+          <p class="big">Heartland Mill, Inc.<br><a href="https://maps.google.com/?q=Heartland+Mill,+904+Hwy+96,+Marienthal,+KS+67863" target="_blank" rel="noopener">904 Hwy 96, Marienthal, Kansas 67863-6368</a></p>
+        </div>
+        <div class="c-block rv d1">
+          <div class="lab">Phone</div>
+          <p class="big">Toll Free: <a href="tel:18002328533">(800) 232-8533</a><br>Tel: <a href="tel:16203794472">(620) 379-4472</a></p>
+        </div>
+        <div class="c-block rv d2">
+          <div class="lab">Email</div>
+          <p class="big"><a href="mailto:info@heartlandmill.com">info@heartlandmill.com</a></p>
+          <p style="margin-top:.6em;font-size:.92rem;color:var(--chaff)">Technical services &amp; lab data requests: <a href="mailto:tleonard642@gmail.com">tleonard642@gmail.com</a></p>
+        </div>
+      </div>
+      <div>
+        <div class="c-block rv d1">
+          <div class="lab">Hours</div>
+          <table class="hours">
+            <tr data-day="1"><td>Monday</td><td>8:30 AM – 6:00 PM</td></tr>
+            <tr data-day="2"><td>Tuesday</td><td>8:30 AM – 6:00 PM</td></tr>
+            <tr data-day="3"><td>Wednesday</td><td>8:30 AM – 6:00 PM</td></tr>
+            <tr data-day="4"><td>Thursday</td><td>8:30 AM – 6:00 PM</td></tr>
+            <tr data-day="5"><td>Friday</td><td>8:30 AM – 6:00 PM</td></tr>
+            <tr data-day="6"><td>Saturday</td><td class="closed">Closed</td></tr>
+            <tr data-day="0"><td>Sunday</td><td class="closed">Closed</td></tr>
+          </table>
+        </div>
+        <a class="btn-gold rv d2" href="mailto:info@heartlandmill.com?subject=Inquiry%20from%20heartlandmill.com" style="display:inline-block">Send us an email</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- footer -->
+<footer>
+  <div class="f-grid">
+    <div class="f-brand">
+      <img src="https://heartlandmill.com/cdn/shop/files/heartland_logo_700x.png?v=1613747670" alt="Heartland Mill" onerror="this.style.display='none'">
+      <p>When you buy a Heartland Mill product, you are directly supporting organic farms across the High Plains.</p>
+    </div>
+    <div>
+      <h5>Pages</h5>
+      <ul>
+        <li><a href="https://heartlandmill.com/">Home</a></li>
+        <li><a href="https://heartlandmill.com/pages/about">About</a></li>
+        <li><a href="https://heartlandmill.com/pages/products">Products</a></li>
+        <li><a href="https://heartlandmill.com/pages/quality">Quality</a></li>
+        <li><a href="https://heartlandmill.com/pages/contact">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Shop</h5>
+      <ul>
+        <li><a href="https://heartlandmill.com/collections/all">All products</a></li>
+        <li><a href="https://heartlandmill.com/cart">Cart</a></li>
+        <li><a href="https://heartlandmill.com/search">Search</a></li>
+        <li><a href="https://heartlandmill.com/account/login">Log in</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>The Mill</h5>
+      <ul>
+        <li><a href="tel:18002328533">(800) 232-8533</a></li>
+        <li><a href="tel:16203794472">(620) 379-4472</a></li>
+        <li><a href="mailto:info@heartlandmill.com">info@heartlandmill.com</a></li>
+        <li><a href="https://maps.google.com/?q=Heartland+Mill,+904+Hwy+96,+Marienthal,+KS+67863" target="_blank" rel="noopener">904 Hwy 96, Marienthal, KS</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="f-bottom">
+    <span>© 2026 Heartland Mill, Inc. &middot; Marienthal, Wichita County, Kansas</span>
+    <span>Certified Organic &middot; Certified Kosher &middot; Grower-Owned Since 1985</span>
+  </div>
+</footer>
+
+<script>
+// reveal on scroll
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.rv,.rv-stamp').forEach(el=>io.observe(el));
+
+// mobile menu
+const mb=document.getElementById('menubtn'),mn=document.getElementById('mainnav');
+mb.addEventListener('click',()=>{const o=mn.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.textContent=o?'Close':'Menu'});
+mn.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{mn.classList.remove('open');mb.setAttribute('aria-expanded','false');mb.textContent='Menu'}));
+
+// product category tabs
+const tabs=document.querySelectorAll('.cat-tabs button'),panels=document.querySelectorAll('.cat-panel');
+tabs.forEach(t=>t.addEventListener('click',()=>{
+  tabs.forEach(x=>{x.classList.remove('on');x.setAttribute('aria-selected','false')});
+  panels.forEach(p=>p.classList.remove('on'));
+  t.classList.add('on');t.setAttribute('aria-selected','true');
+  document.querySelector('.cat-panel[data-panel="'+t.dataset.cat+'"]').classList.add('on');
+}));
+
+// lot number decoder
+const reads={
+  date:'<b>02180 — the date.</b> The first five digits are the production date: February (02) 18 (18), 2010 (0). This product was made or packed on 02/18/2010.',
+  prod:'<b>U9 — the product ID.</b> The next two digits identify the product: in this case, unbleached, unenriched all purpose flour. (U1 = malted UBAP 50 lb, P1 = Baker\u2019s Patent 50 lb, UH = Strong Bread 50 lb, W1 = whole wheat 50 lb, G1 = Golden Buffalo 50 lb...)',
+  blend:'<b>A0 — the wheat blend.</b> The final digits identify the exact blend of wheats this flour was milled from: the first (A) blend of 2010 (0). High-gluten/whole-wheat blends get a four-digit number instead — 1002 is the 2nd blend of 2010.'
+};
+const lr=document.getElementById('lotread'),segs=document.querySelectorAll('.lotseg');
+function setRead(k){segs.forEach(s=>s.classList.toggle('hot',s.dataset.k===k));lr.innerHTML=reads[k]}
+segs.forEach(s=>{
+  s.addEventListener('mouseenter',()=>setRead(s.dataset.k));
+  s.addEventListener('focus',()=>setRead(s.dataset.k));
+  s.addEventListener('click',()=>setRead(s.dataset.k));
+});
+
+// highlight today's hours
+const today=new Date().getDay();
+document.querySelectorAll('.hours tr').forEach(tr=>{if(+tr.dataset.day===today)tr.classList.add('today')});
+</script>
+</body>
+</html>
